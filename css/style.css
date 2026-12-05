@@ -1,0 +1,847 @@
+/* ==================================
+   1. PENGATURAN DASAR
+================================== */
+
+:root {
+    --primary: #a382c5;
+    --secondary: #e8c9e8;
+    --pink: #f6dce9;
+    --cream: #fffaf5;
+    --dark: #393044;
+    --text: #6e6475;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+section {
+    scroll-margin-top: 75px;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+
+/* ==================================
+   2. NAVBAR
+================================== */
+
+.navbar {
+    background-color: rgba(255, 250, 245, 0.95);
+    padding: 18px 0;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.navbar-brand span,
+.footer h4 span {
+    color: var(--primary);
+}
+
+.nav-link {
+    color: var(--dark);
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+
+/* ==================================
+   3. HOME SECTION
+================================== */
+
+.home-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 130px 0 70px;
+
+    background:
+        radial-gradient(circle at 10% 20%, #f6dce9, transparent 35%),
+        radial-gradient(circle at 90% 80%, #e8dafa, transparent 35%),
+        var(--cream);
+}
+
+.welcome-text {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.home-section h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.home-section h1 span {
+    color: var(--primary);
+}
+
+.home-section h3 {
+    font-size: 23px;
+    color: var(--text);
+    margin-bottom: 20px;
+}
+
+.home-description {
+    color: var(--text);
+    max-width: 500px;
+    line-height: 1.9;
+}
+
+.home-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-main,
+.btn-outline {
+    display: inline-block;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-main {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-main:hover {
+    background: var(--dark);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: white;
+}
+
+
+/* Foto Profil */
+
+.profile-frame {
+    width: 310px;
+    height: 360px;
+    margin: auto;
+    position: relative;
+    border-radius: 48% 48% 35% 35%;
+    background: linear-gradient(135deg, #f7cce5 0%, #d9c8f5 45%, #bce4f5 100%);
+    border: 8px solid white;
+    box-shadow: 0 15px 35px rgba(155, 121, 189, 0.25), 0 5px 15px rgba(246,204,229,0.4);
+    overflow: hidden;
+}
+
+.profile-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+}
+
+.profile-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+}
+
+.profile-placeholder i {
+    font-size: 65px;
+}
+
+.profile-placeholder p {
+    margin-top: 10px;
+}
+
+
+/* ==================================
+   4. JUDUL SECTION
+================================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading > p:first-child {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.section-heading h2 span {
+    color: var(--primary);
+}
+
+.heading-description {
+    color: var(--text);
+    margin-top: 15px;
+}
+
+
+/* ==================================
+   5. ABOUT SECTION
+================================== */
+
+.about-card {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.05);
+}
+
+.about-card h3 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-card p {
+    color: var(--text);
+    line-height: 2;
+    font-size: 14px;
+}
+
+.about-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.about-info div {
+    background: #f7eff9;
+    padding: 12px 17px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.about-info i {
+    margin-right: 6px;
+}
+
+
+/* ==================================
+   6. SKILLS SECTION
+================================== */
+
+.skills-section {
+    background-color: #f8eff8;
+}
+
+.skill-card {
+    background: white;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 20px;
+    height: 100%;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(155,121,189,0.15);
+}
+
+.skill-card i {
+    font-size: 40px;
+    color: var(--primary);
+}
+
+.skill-card h5 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.skill-card p {
+    font-size: 12px;
+    color: var(--text);
+    margin-bottom: 0;
+}
+
+
+/* ==================================
+   7. PROJECT SECTION
+================================== */
+
+.project-card {
+    height: 100%;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(155,121,189,0.15);
+}
+
+.project-image {
+    height: 210px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #f5dceb, #ded0f1);
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+}
+
+.project-fallback {
+    font-size: 65px;
+    color: var(--primary);
+}
+
+.project-content {
+    padding: 25px;
+}
+
+.project-category {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.project-content h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.project-content p {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 70px;
+}
+
+.project-tags {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.project-tags span {
+    font-size: 10px;
+    padding: 6px 10px;
+    border-radius: 15px;
+    color: var(--primary);
+    background: #f6edf8;
+}
+
+.project-link {
+    background: none;
+    border: none;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.project-link:hover {
+    color: var(--dark);
+}
+
+
+/* ==================================
+   8. CONTACT SECTION
+================================== */
+
+.contact-section {
+    background: linear-gradient(135deg, #f6e2ee, #eee3fa);
+}
+
+.contact-card {
+    background: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+.contact-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.contact-card p {
+    color: var(--text);
+    font-size: 14px;
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contact-links a {
+    text-decoration: none;
+    background: var(--primary);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+}
+
+
+/* ==================================
+   9. FOOTER
+================================== */
+
+.footer {
+    background: var(--dark);
+    text-align: center;
+    color: white;
+    padding: 35px 0;
+}
+
+.footer h4 {
+    font-weight: 800;
+}
+
+.footer p {
+    font-size: 13px;
+    color: #d7cbdc;
+}
+
+.copyright {
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+
+/* ==================================
+   10. PROJECT MODAL
+================================== */
+
+.modal-content {
+    border: none;
+    border-radius: 20px;
+}
+
+.modal-header {
+    background: #f7eff9;
+    border-radius: 20px 20px 0 0;
+}
+
+.modal-title {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.modal-body {
+    color: var(--text);
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+
+/* ==================================
+   11. RESPONSIVE MOBILE
+================================== */
+
+@media (max-width: 768px) {
+
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .home-section {
+        text-align: center;
+        padding-top: 140px;
+    }
+
+    .home-description {
+        margin: auto;
+    }
+
+    .home-buttons {
+        justify-content: center;
+    }
+
+    .profile-frame {
+        width: 240px;
+        height: 280px;
+        margin-top: 50px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .about-card {
+        padding: 25px;
+    }
+
+    .about-info {
+        flex-direction: column;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+}
+
+
+/* ==================================
+   12. ANIMASI
+================================== */
+
+.project-card,
+.skill-card,
+.about-card {
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==================================
+   13. FLOATING SHAPES
+================================== */
+
+.home-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.home-content {
+    position: relative;
+    z-index: 2;
+}
+
+.floating-shapes {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.shape {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.55;
+    animation: floating 6s ease-in-out infinite;
+}
+
+.shape-1 {
+    width: 100px;
+    height: 100px;
+    background: #e8c9e8;
+    top: 15%;
+    left: 8%;
+}
+
+.shape-2 {
+    width: 70px;
+    height: 70px;
+    background: #bce4f5;
+    bottom: 15%;
+    right: 12%;
+    animation-delay: 2s;
+}
+
+.shape-3 {
+    width: 50px;
+    height: 50px;
+    background: #f6dce9;
+    top: 25%;
+    right: 25%;
+    animation-delay: 4s;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+/* ==================================
+   14. SCROLL ANIMATION
+================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mengurangi animasi jika pengguna memilihnya */
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .shape {
+        animation: none;
+    }
+}/* ==================================
+   14. SCROLL ANIMATION
+================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mengurangi animasi jika pengguna memilihnya */
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .shape {
+        animation: none;
+    }
+}
+
+/* ==================================
+   15. DARK MODE & LIGHT MODE
+================================== */
+
+/* Transisi perubahan tema */
+body,
+.navbar,
+.project-card,
+.skill-card,
+.about-card,
+.contact-section {
+    transition: background-color 0.4s ease,
+                color 0.4s ease,
+                border-color 0.4s ease;
+}
+
+/* Tombol tema */
+.theme-toggle {
+    border: none;
+    background: #f6dce9;
+    color: #393044;
+    padding: 9px 13px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 12px;
+}
+
+/* DARK MODE */
+body.dark-mode {
+    background-color: #211b2b;
+    color: #f5edf9;
+}
+
+/* Navbar */
+body.dark-mode .navbar {
+    background-color: #30263d !important;
+}
+
+body.dark-mode .navbar .nav-link,
+body.dark-mode .navbar-brand {
+    color: #f5edf9 !important;
+}
+
+/* Section */
+body.dark-mode .section-padding,
+body.dark-mode .home-section {
+    background-color: #211b2b;
+}
+
+/* Judul dan teks */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode .section-title {
+    color: #f5edf9;
+}
+
+/* Card */
+body.dark-mode .project-card,
+body.dark-mode .skill-card,
+body.dark-mode .about-card {
+    background-color: #30263d;
+    color: #f5edf9;
+    border-color: #554565;
+}
+
+/* Contact */
+body.dark-mode .contact-section {
+    background-color: #30263d;
+}
+
+/* Footer */
+body.dark-mode footer {
+    background-color: #181320;
+    color: #f5edf9;
+}
+
+/* Tombol dark mode */
+body.dark-mode .theme-toggle {
+    background-color: #554565;
+    color: #fff;
+}
+
+
+/* ==================================
+   PERBAIKAN CONTACT DARK MODE
+================================== */
+
+/* Judul Contact */
+body.dark-mode #contact h1,
+body.dark-mode #contact h2,
+body.dark-mode #contact h3,
+body.dark-mode #contact h4,
+body.dark-mode #contact p {
+    color: #e4c6f3 !important;
+}
+
+/* Tulisan LET'S CONNECT */
+body.dark-mode #contact .section-subtitle,
+body.dark-mode #contact .subtitle,
+body.dark-mode #contact .section-label {
+    color: #6c568f !important;
+}
+
+/* Judul Contact Me */
+body.dark-mode #contact .section-title,
+body.dark-mode #contact h1,
+body.dark-mode #contact h2 {
+    color: #d49df0 !important;
+}
+
+/* Kotak Contact */
+body.dark-mode #contact .contact-card {
+    background-color: #30263d !important;
+    color: #f5edf9 !important;
+    border-color: #554565;
+}
+
+/* Tulisan di dalam kotak Contact */
+body.dark-mode #contact .contact-card h2,
+body.dark-mode #contact .contact-card p {
+    color: #e1c6ef !important;
+}
+
+/* Tombol Email, GitHub, Instagram */
+body.dark-mode #contact .contact-links a {
+    color: #ffffff !important;
+}
+
+/* Warna teks gradient pada judul */
+body.dark-mode #contact .section-title span,
+body.dark-mode #contact h1 span,
+body.dark-mode #contact h2 span {
+    background: none !important;
+    -webkit-text-fill-color: #d1bcf4 !important;
+}
+
+
